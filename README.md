@@ -1,69 +1,49 @@
-✈️ Travel Itinerary Planner
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Itinerary Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-A simple web application that helps users plan and organize their trips in one place.
+<body>
 
-📌 About the Project
+    <div class="container">
 
-The Travel Itinerary Planner allows users to add and manage their travel plans by entering important trip details such as destination, date, activities, travel information, and notes.
+        <h1>✈️ Travel Itinerary Planner</h1>
+        <p class="subtitle">Plan your trip in one place</p>
 
-This project is developed as part of a GitHub project assignment to understand the basic Git and GitHub workflow, including commits, branches, merging, and conflict resolution.
+        <div class="form-box">
 
-🚀 Features
+            <h2>Add Trip Details</h2>
 
-- 📍 Add travel destination
-- 📅 Select travel date
-- 🎯 Add activities
-- 🚆 Add travel details
-- 📝 Add additional notes
-- ✏️ Edit travel plans
-- 🗑️ Delete travel plans
-- 💾 Store data using Local Storage
-- 🔄 Data remains available after refreshing the page
+            <label>Destination</label>
+            <input type="text" id="destination" placeholder="Enter destination">
 
-🛠️ Technologies Used
+            <label>Date</label>
+            <input type="date" id="date">
 
-- HTML
-- CSS
-- JavaScript
-- Browser Local Storage
-- Git
-- GitHub
+            <label>Activity</label>
+            <input type="text" id="activity" placeholder="Example: Visit museum">
 
-📂 Project Structure
+            <label>Travel Details</label>
+            <input type="text" id="travelDetails" placeholder="Example: Train - 8:00 AM">
 
-travel-itinerary-planner/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+            <label>Notes</label>
+            <textarea id="notes" placeholder="Enter additional notes"></textarea>
 
-▶️ How to Run
+            <button onclick="addTrip()">Add Trip</button>
 
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open "index.html" in a web browser.
-4. Enter your trip details.
-5. Click Add Trip to create your itinerary.
+        </div>
 
-💡 Example
+        <h2 class="plan-title">My Travel Plans</h2>
 
-A travel plan can contain:
+        <div id="tripList"></div>
 
-- Destination: Mysore
-- Date: 20 October 2026
-- Activity: Visit Mysore Palace
-- Travel Details: Bus – 7:00 AM
-- Notes: Carry college ID
+    </div>
 
-🎯 Project Objective
+    <script src="script.js"></script>
 
-The main objective of this project is to create a simple and user-friendly travel planning application while gaining practical experience with GitHub collaboration and version control.
-
-👥 Team
-
-Team 9 – Syntax Squard 🔥
-
-📄 License
-
-This project is created for educational purposes.# Traval-itinerary-planner-
+</body>
+</html>
